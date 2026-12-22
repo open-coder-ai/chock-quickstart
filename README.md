@@ -33,7 +33,7 @@ Tiers: `commit` is a git hook or CI gate that exits non-zero. `in-agent` is the 
 
 ## Install
 
-chock is on PyPI, but the release there (0.15.2, 30 Sep 2026) is older than the engine this page describes. Install the frozen engine from its commit (Python 3.11 or newer):
+chock 1.4.0 is on PyPI (`pip install chock==1.4.0`), and its tag `v1.4.0` is the engine commit this page describes. To install that exact commit instead (Python 3.11 or newer):
 
 ```bash
 pip install "chock @ git+https://github.com/open-coder-ai/chock@22c9da556d6f287c6a68597b2f83e36ca3fe7cc4"
