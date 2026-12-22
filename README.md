@@ -1,6 +1,6 @@
 <div align="center">
 
-<p><img src="https://raw.githubusercontent.com/open-coder-ai/chock/main/docs/assets/readme/cover-chock-quickstart.png" alt="chock-quickstart wordmark and mark on a dusk-blue background." width="100%"></p>
+<p><img src="https://raw.githubusercontent.com/open-coder-ai/chock/main/docs/assets/readme/cover-chock-quickstart.png" alt="chock-quickstart: what chock init writes into an empty repository, with no policies installed yet." width="100%"></p>
 
 </div>
 
