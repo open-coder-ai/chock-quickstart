@@ -36,7 +36,7 @@ Tiers: `commit` is a git hook or CI gate that exits non-zero. `in-agent` is the 
 chock is on PyPI (`pip install chock`, Python 3.11 or newer). To install the exact engine commit this page describes instead:
 
 ```bash
-pip install "chock @ git+https://github.com/open-coder-ai/chock@0e5e69483af8480a6c9aea6d3a5af2e1d940d54a"
+pip install "chock @ git+https://github.com/open-coder-ai/chock@8d18b8761351743b4839531fef9b17ed07ac1c00"
 ```
 
 ### Two ways to adopt it
